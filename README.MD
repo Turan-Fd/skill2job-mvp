@@ -53,4 +53,4 @@ Tətbiqin APK faylını yükləmək üçün `index.html` səhifəsindəki yükl�
 APK faylı:
 
 ```text
-downloads/Skill2Job.apk
+https://skill2job-download.netlify.app
